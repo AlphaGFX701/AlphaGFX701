@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><img width="100%" src="assets/eduquest/moonlit-ronin.png" alt="EduQuest · Code & Magic Academy. A ronin watches the floating academy under a full moon."></a>
+  <img src="assets/wanderer.gif" width="100%" alt="A wandering swordsman watches golden leaves drift toward the moonlit Sky-Island Academy.">
 </p>
 
 <h1 align="center">🍃 Yasuo — the Unforgiven</h1>
