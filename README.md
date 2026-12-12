@@ -2,7 +2,7 @@
   <img src="assets/wanderer.gif" width="100%" alt="A wandering swordsman watches golden leaves drift toward the moonlit Sky-Island Academy.">
 </p>
 
-<h1 align="center">🍃 Yasuo — The Wandering Blade</h1>
+<h1 align="center">🍃 Yasuo — the Unforgiven</h1>
 <p align="center"><em>The wind guides my blade. Curiosity guides my code.</em></p>
 <p align="center"><a href="#main-quest">Main quest</a> · <a href="#arsenal">Arsenal</a> · <a href="#quest-log">Quest log</a> · <a href="#field-record">Field record</a></p>
 
