@@ -22,7 +22,7 @@
   <a href="#-tech-stack">Tech Stack</a> · <a href="#-trophy-hall">Trophy Hall</a> · <a href="#-github-analytics">GitHub Analytics</a> · <a href="#-connect-with-me">Connect With Me</a>
 </p>
 
-## ⛩️ Main quest
+## ⛩ Main quest
 
 ### 🏯 EduQuest　✦　Code & Magic Academy
 
@@ -100,7 +100,7 @@ At Broken Span, you learn to print text on two lines. In Coven Grove, that same 
 
 </details>
 
-## ⚔️ Arsenal
+## ⚔ Arsenal
 
 | Slot | Equipped |
 | :--- | :--- |
@@ -108,7 +108,7 @@ At Broken Span, you learn to print text on two lines. In Coven Grove, that same 
 | 🌀 World building | `React` · `Three.js` · `React Three Fiber` |
 | 🛡️ Build & tests | `Vite` · `Vitest` · `Playwright` |
 
-### 🛠️ Tech Stack
+### 🛠 Tech Stack
 
 <p>
   <img src="assets/tool-typescript.svg" alt="TypeScript">
@@ -153,7 +153,7 @@ At Broken Span, you learn to print text on two lines. In Coven Grove, that same 
 
 <sub>Snapshot taken December 13, 2026 · Languages by code bytes across 23 public repositories. Activity covers December 14, 2025 through December 13, 2026. The chart starts in July, the first active month.</sub>
 
-## 🗺️ Field record
+## 🗺 Field record
 
 ![A guiding light crosses 24 weeks of GitHub activity. 121 contributions across 26 active days, with a peak of 21 in one day.](assets/trail.gif)
 
