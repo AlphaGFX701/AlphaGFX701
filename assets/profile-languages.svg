@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="222" viewBox="0 0 380 222">
+<title>Most Used Languages</title>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#edf4ff">
+<rect x="1" y="1" width="378" height="220" rx="13" fill="#0b172c" stroke="#34516a"/>
+<path d="M20 29h7v-7h3v7h7v3h-7v7h-3v-7h-7Z" fill="#ffcb78"/>
+<path d="M20 53H360" stroke="#28405a"/>
+<text x="48" y="37" font-size="20" font-weight="700" text-anchor="start" fill="#edf4ff">Most Used Languages</text>
+<rect x="20.000" y="72" width="226.094" height="14" fill="#63b6ff"/>
+<rect x="20" y="113" width="9" height="9" fill="#63b6ff"/>
+<text x="35" y="123" font-size="14" font-weight="500" text-anchor="start" fill="#edf4ff">TypeScript</text>
+<text x="181" y="123" font-size="14" font-weight="700" text-anchor="end" fill="#63b6ff">66.5%</text>
+<rect x="246.094" y="72" width="37.698" height="14" fill="#bb9eff"/>
+<rect x="194" y="113" width="9" height="9" fill="#bb9eff"/>
+<text x="209" y="123" font-size="14" font-weight="500" text-anchor="start" fill="#edf4ff">CSS</text>
+<text x="355" y="123" font-size="14" font-weight="700" text-anchor="end" fill="#bb9eff">11.1%</text>
+<rect x="283.792" y="72" width="34.369" height="14" fill="#ffcb78"/>
+<rect x="20" y="145" width="9" height="9" fill="#ffcb78"/>
+<text x="35" y="155" font-size="14" font-weight="500" text-anchor="start" fill="#edf4ff">HTML</text>
+<text x="181" y="155" font-size="14" font-weight="700" text-anchor="end" fill="#ffcb78">10.1%</text>
+<rect x="318.161" y="72" width="29.500" height="14" fill="#87e4dc"/>
+<rect x="194" y="145" width="9" height="9" fill="#87e4dc"/>
+<text x="209" y="155" font-size="14" font-weight="500" text-anchor="start" fill="#edf4ff">JavaScript</text>
+<text x="355" y="155" font-size="14" font-weight="700" text-anchor="end" fill="#87e4dc">8.7%</text>
+<rect x="347.661" y="72" width="9.792" height="14" fill="#ec8590"/>
+<rect x="20" y="177" width="9" height="9" fill="#ec8590"/>
+<text x="35" y="187" font-size="14" font-weight="500" text-anchor="start" fill="#edf4ff">Python</text>
+<text x="181" y="187" font-size="14" font-weight="700" text-anchor="end" fill="#ec8590">2.9%</text>
+<rect x="357.453" y="72" width="2.547" height="14" fill="#a3b6ce"/>
+<rect x="194" y="177" width="9" height="9" fill="#a3b6ce"/>
+<text x="209" y="187" font-size="14" font-weight="500" text-anchor="start" fill="#edf4ff">Other</text>
+<text x="355" y="187" font-size="14" font-weight="700" text-anchor="end" fill="#a3b6ce">0.7%</text>
+
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="222" viewBox="0 0 380 222">
+<title>GitHub Stats</title>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#edf4ff">
+<rect x="1" y="1" width="378" height="220" rx="13" fill="#0b172c" stroke="#34516a"/>
+<path d="M20 29h7v-7h3v7h7v3h-7v7h-3v-7h-7Z" fill="#ffcb78"/>
+<path d="M20 53H360" stroke="#28405a"/>
+<text x="48" y="37" font-size="20" font-weight="700" text-anchor="start" fill="#edf4ff">GitHub Stats</text>
+<text x="22" y="82" font-size="16" font-weight="500" text-anchor="start" fill="#afc4db">Public repositories</text>
+<text x="358" y="82" font-size="16" font-weight="700" text-anchor="end" fill="#87e4dc">23</text>
+<text x="22" y="112" font-size="16" font-weight="500" text-anchor="start" fill="#afc4db">Stars earned</text>
+<text x="358" y="112" font-size="16" font-weight="700" text-anchor="end" fill="#87e4dc">1</text>
+<text x="22" y="142" font-size="16" font-weight="500" text-anchor="start" fill="#afc4db">Contributions</text>
+<text x="358" y="142" font-size="16" font-weight="700" text-anchor="end" fill="#ffcb78">143</text>
+<text x="22" y="172" font-size="16" font-weight="500" text-anchor="start" fill="#afc4db">Active days</text>
+<text x="358" y="172" font-size="16" font-weight="700" text-anchor="end" fill="#87e4dc">30</text>
+<text x="22" y="202" font-size="16" font-weight="500" text-anchor="start" fill="#afc4db">Best day</text>
+<text x="358" y="202" font-size="16" font-weight="700" text-anchor="end" fill="#87e4dc">21 contributions</text>
+
+</g>
+</svg>
