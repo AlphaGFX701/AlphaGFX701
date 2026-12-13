@@ -28,6 +28,27 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### ⚔️ Combat V2　·　Break the seal
+
+![The Mage casts Fireball against the Coven Witch and her guardian in EduQuest](assets/eduquest/fireball.gif)
+
+**4 regions　✦　21 pixel monsters　✦　12 C lessons**
+
+In The Verdant Maze, every one of the eight stops has a fight. Read the code, predict its output and write a spell. Each correct answer breaks a layer of armor with a free counter, even at zero MP.
+
+| A three-enemy encounter | Training Mastery |
+| :---: | :---: |
+| ![Three enemies at Moonwell](assets/eduquest/moonwell.webp) | ![Practicing Fireball II without spending MP](assets/eduquest/training.webp) |
+
+<details>
+<summary><b>✦ Playtest　·　Check a solution</b></summary>
+
+**Show answer** highlights the right choice. **Fill solution** writes the C statement and leaves the final check to you. Playtest progress stays separate from the main Record.
+
+![A filled printf exercise in the playtest](assets/eduquest/solution.webp)
+
+</details>
+
 **[▶ Gameplay trailer · 03:37](https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas)**　 · 　[Download MP4 · 1080p](https://github.com/AlphaGFX701/AlphaGFX701/releases/download/eduquest-world-atlas/EduQuest-World-Atlas-1080p.mp4)　 · 　Thai dialogue & game audio
 
 #### 🌌 Ⅰ　Beyond the Semester Gate
@@ -45,12 +66,6 @@ Follow the river through the forest, trace the mine rails down to the lava, then
 Open the 2D map to compare **Drowned Ford** and **Skull Hollow** before committing to a route.
 
 ![The Verdant Maze route view switches between the two destinations](assets/eduquest/route.gif)
-
-#### 🪄 Ⅲ　From source code to sorcery
-
-Open the spellbook, read the expected output and write a C statement. Get it right and watch **Fireball** leave the page.
-
-![A C spell is cast in a turn-based encounter](assets/eduquest/fireball.gif)
 
 <details>
 <summary><b>🎭 Character creation　·　Warrior, Archer or Mage</b></summary>
@@ -79,8 +94,6 @@ Open the spellbook, read the expected output and write a C statement. Get it rig
 
 Read the enemy's next move. Guard to build a rune or time a parry for two. You can swap one skill per fight.
 
-![Parry timing in the forest](assets/eduquest/parry.gif)
-
 | Quick Swap | Combat settings |
 | :---: | :---: |
 | ![Swapping a skill](assets/eduquest/swap.webp) | ![Combat display settings](assets/eduquest/settings.webp) |
@@ -92,7 +105,7 @@ Read the enemy's next move. Guard to build a rune or time a parry for two. You c
 
 At Broken Span, you learn to print text on two lines. In Coven Grove, that same lesson breaks the Witch's seal.
 
-![The Witch and her guardian are joined by Magic Link](assets/eduquest/link.gif)
+![The Witch and her guardian are joined by Magic Link](assets/eduquest/linked.webp)
 
 | Victory | Mastery Trial |
 | :---: | :---: |
