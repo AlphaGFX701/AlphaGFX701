@@ -28,6 +28,16 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Four realms · Parry every hit
+
+[![The four islands, a trip through the Ashen Caverns and a three-hit counter in the Shadow Realm](assets/eduquest/four-realms.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/four-realms.mp4)
+
+**[Watch the four realms with stereo sound · 01:12](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/four-realms.mp4)**
+
+Merlin introduces each region. A pool of **192 C questions** spans 12 lessons. At **00:14**, a wrong answer halves the hero's attack, healing and guard for the turn.
+
+Watch the Archer catch both hits at **00:31**. At **00:47**, the Mage misses once but can still parry the next blow. At **01:03**, the Knight catches all three and lands a double-strength counter.
+
 ### Answer in C · Parry on impact
 
 [![The Ink Sprite asks a C question, the Mage lands a Fireball, and the Archer and Knight counter on contact](assets/eduquest/parry-and-c.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/parry-and-c.mp4)
