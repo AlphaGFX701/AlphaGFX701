@@ -30,6 +30,10 @@
 
 ### Enemy turns  /  21 attack effects
 
+**[▶ Hear all 21 enemy attacks · 00:56](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/monster-sound.mp4)**
+
+Listen for the chains of the Death Warden and the submerged bells of the Drowned Cantor. The last two encounters show a perfect parry. Music is muted in this recording so you can hear each cast travel across the field.
+
 Watch the Witch weave a hex, the Crimson Demon breathe fire, the Drowned Cantor send out sound waves and the Death Warden cast a chain. The camera follows the attack. A blue arc shows where a guard catches the hit.
 
 ![Four in-game attacks, with direct hits on the Mage and Archer followed by two guarded hits](assets/eduquest/enemy-strikes.gif)
