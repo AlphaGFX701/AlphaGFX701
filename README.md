@@ -28,6 +28,12 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Semester Gate · Four islands in motion
+
+[![The four rotating islands at the Semester Gate](assets/eduquest/semester-gate.gif)](assets/eduquest/verdant.png)
+
+Hover over an island to turn it. In **The Verdant Maze**, follow the river crossing at **03** to the fork at **04**. The trail past **07** leads to the Coven Witch. [See the full map](assets/eduquest/verdant.png).
+
 ### Trial of the Shadow · Six skills per class
 
 ![A Knight challenges his shadow, tests a shield formula and unlocks Tier II. The Archer and Mage face their own doubles.](assets/eduquest/shadow-trial.gif)
@@ -136,9 +142,9 @@ Follow the river through the forest, trace the mine rails down to the lava, then
 
 | 01　The Verdant Maze | 02　The Ashen Caverns |
 | :---: | :---: |
-| ![The forest island rotates around a branching river crossing](assets/eduquest/maze.gif) | ![A spiral mine with tracks around a lava pit](assets/eduquest/caverns.gif) |
+| ![A crossing beneath the northern trail](assets/eduquest/verdant.png) | ![Furnace at the centre of the mine](assets/eduquest/stage2-route.png) |
 | **03　The Bloodmoor** | **04　The Shadow Realm** |
-| ![An orbit around the two banks of the flooded city](assets/eduquest/bloodmoor.gif) | ![The citadel and its concentric walls rotate into view](assets/eduquest/shadow.gif) |
+| ![A cathedral above the flooded crossing](assets/eduquest/stage3-route.png) | ![A citadel above a violet chasm](assets/eduquest/stage4-route.png) |
 
 #### 🌲 Ⅱ　One forest, two paths
 
