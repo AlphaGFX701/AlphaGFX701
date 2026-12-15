@@ -28,9 +28,13 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
-### ⚔️ Combat V2　·　Break the seal
+### ⚔️ Combat Studio V2　·　Three ways to break the seal
 
-![The Mage casts Fireball against the Coven Witch and her guardian in EduQuest](assets/eduquest/fireball.gif)
+![Knight spins into Banner Cry, Archer lets Twin Fletch fly and Mage ignites Fireball in Coven Grove](assets/eduquest/combat-studio-v2.gif)
+
+**Knight** closes the distance with a spinning slash. **Archer** sends two arrows along crossing paths. **Mage** calls down a burst of fire. All 18 skills have their own icon and timing.
+
+The Witch stops the fight at half health. Print `Moon` and `Bloom` on separate lines to break her seal. When the battle resumes, the chain on Fireball shows how many turns to wait. Choose another move while the Wisp guards her.
 
 **4 regions　✦　21 pixel monsters　✦　12 C lessons**
 
