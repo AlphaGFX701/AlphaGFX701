@@ -28,13 +28,21 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Trial of the Shadow · Six skills per class
+
+![A Knight challenges his shadow, tests a shield formula and unlocks Tier II. The Archer and Mage face their own doubles.](assets/eduquest/shadow-trial.gif)
+
+All six class skills travel with you. Open **Skill** and press **1–6** to inspect a move. After its first cast, choose **Train · Upgrade II** to face your shadow.
+
+The shadow tests one C return statement against eight inputs. A wrong answer shows the first case that failed. Pass all eight and the skill costs **2 MP less**. Practice pauses combat, so you can retry without spending a turn.
+
 ### Pick a landmark · Prepare a spell
 
 ![The Ashen Caverns, Bloodmoor and Shadow Realm shown as 3D islands and 2D routes, followed by the spellbook and the first lesson battle](assets/eduquest/choose-your-route.gif)
 
 All four chapters now use the same controls. Press **M** to switch between **3D Island** and **2D Route**. Select a pin to inspect it, then press **E** to enter. You can compare both forks before committing.
 
-At **01**, **04** and **07**, defeat the guards to save your progress and recover HP and MP. In the later regions, take four spells into battle, write C for the first cast and time your parries against each hit.
+At **01**, **04** and **07**, defeat the guards to save your progress and recover HP and MP. Write C for your first cast and time a parry against each incoming hit.
 
 ### Four realms · Parry every hit
 
@@ -107,9 +115,9 @@ The Witch stops the fight at half health. Print `Moon` and `Bloom` on separate l
 
 In The Verdant Maze, every one of the eight stops has a fight. Read the code, predict its output and write a spell. Each correct answer breaks a layer of armor with a free counter, even at zero MP.
 
-| A three-enemy encounter | Training Mastery |
+| A three-enemy encounter | The Ashen Mage |
 | :---: | :---: |
-| ![Three enemies at Moonwell](assets/eduquest/moonwell.webp) | ![Practicing Fireball II without spending MP](assets/eduquest/training.webp) |
+| ![Three enemies at Moonwell](assets/eduquest/moonwell.webp) | ![Testing the Fireball formula against the Mage’s shadow](assets/eduquest/shadow-mage.webp) |
 
 <details>
 <summary><b>✦ Playtest　·　Check a solution</b></summary>
@@ -161,13 +169,13 @@ Open the 2D map to compare **Drowned Ford** and **Skull Hollow** before committi
 </details>
 
 <details>
-<summary><b>⚡ Battle tactics　·　Perfect Parry, Quick Swap and combat settings</b></summary>
+<summary><b>⚡ Battle tactics　·　Perfect Parry, class skills and combat settings</b></summary>
 
-Read the enemy's next move. Guard to build a rune or time a parry for two. You can swap one skill per fight.
+Read the enemy's next move. Guard to build a rune or time a parry for two. Preview the cost and target of any class skill before casting.
 
-| Quick Swap | Combat settings |
+| All six class skills | Combat settings |
 | :---: | :---: |
-| ![Swapping a skill](assets/eduquest/swap.webp) | ![Combat display settings](assets/eduquest/settings.webp) |
+| ![Six Knight skills in the battle menu](assets/eduquest/six-skills.webp) | ![Combat display settings](assets/eduquest/settings.webp) |
 
 </details>
 
