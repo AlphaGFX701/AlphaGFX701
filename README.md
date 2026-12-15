@@ -28,6 +28,14 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Pick a landmark · Prepare a spell
+
+![The Ashen Caverns, Bloodmoor and Shadow Realm shown as 3D islands and 2D routes, followed by the spellbook and the first lesson battle](assets/eduquest/choose-your-route.gif)
+
+All four chapters now use the same controls. Press **M** to switch between **3D Island** and **2D Route**. Select a pin to inspect it, then press **E** to enter. You can compare both forks before committing.
+
+At **01**, **04** and **07**, defeat the guards to save your progress and recover HP and MP. In the later regions, take four spells into battle, write C for the first cast and time your parries against each hit.
+
 ### Four realms · Parry every hit
 
 [![The four islands, a trip through the Ashen Caverns and a three-hit counter in the Shadow Realm](assets/eduquest/four-realms.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/four-realms.mp4)
