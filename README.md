@@ -28,6 +28,16 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### 🌒 Field Bestiary　·　Four regions, 21 monsters
+
+Watch the Ember Skull open its jaw and the Rootbound Stag lower its antlers. Each creature has its own idle, attack, hit reaction and defeat animation.
+
+![All 21 EduQuest creatures in motion, grouped by region](assets/eduquest/field-bestiary.gif)
+
+| Briar Court · Treant and Thornbell | Coven Grove · Moon Seal |
+| :---: | :---: |
+| ![The Knight at Briar Court](assets/eduquest/briar-court.png) | ![The Witch waits behind her seal during the C challenge](assets/eduquest/moon-seal.png) |
+
 ### ⚔️ Combat Studio V2　·　Three ways to break the seal
 
 ![Knight spins into Banner Cry, Archer lets Twin Fletch fly and Mage ignites Fireball in Coven Grove](assets/eduquest/combat-studio-v2.gif)
