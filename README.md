@@ -28,15 +28,19 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
-### Combat audio　·　18 hero skills and 21 monster attacks
+### Hero spells　·　18 skills in Coven Grove
 
-**[▶ Watch the in-game sound reel · 01:29 · Stereo](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/skill-voices.mp4)**
+**[▶ Watch all 18 skills with stereo sound · 00:39](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/hero-spells.mp4)**
 
-Listen for the Knight’s footsteps before Shield Bash, the three releases of Rapid Shot and the crackle after Fireball lands. Each skill has its own windup and impact. Protective spells sound as the ward forms.
+[![Banner Cry calls down a golden sword, Twin Fletch crosses two arrows and Fireball ignites the ground](assets/eduquest/combat-studio-v2.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/hero-spells.mp4)
 
-| 00:00 | 00:13 | 00:25 | 00:38 |
-| --- | --- | --- | --- |
-| Knight | Archer | Mage | All 21 enemies |
+| 00:00 · Knight | 00:13 · Archer | 00:25 · Mage |
+| --- | --- | --- |
+| Watch the sword fall on the last beat of Banner Cry. | Follow the crossing trails of Twin Fletch. | Trace the energy Siphon draws back to the caster. |
+
+### Enemy turns　·　21 monsters across four regions
+
+**[▶ Earlier combat recording with enemy attacks from 00:38 · 01:29 · Stereo](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/skill-voices.mp4)**
 
 [![The Coven Witch and Crimson Demon hit their targets before two guards catch the Drowned Cantor and Death Warden spells](assets/eduquest/enemy-strikes.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/skill-voices.mp4)
 
@@ -60,8 +64,6 @@ Watch the Ember Skull open its jaw and the Rootbound Stag lower its antlers. Eac
 | ![The Knight at Briar Court](assets/eduquest/briar-court.png) | ![The Witch waits behind her seal during the C challenge](assets/eduquest/moon-seal.png) |
 
 ### ⚔️ Combat Studio V2　·　Three ways to break the seal
-
-![Knight spins into Banner Cry, Archer lets Twin Fletch fly and Mage ignites Fireball in Coven Grove](assets/eduquest/combat-studio-v2.gif)
 
 **Knight** closes the distance with a spinning slash. **Archer** sends two arrows along crossing paths. **Mage** calls down a burst of fire. All 18 skills have their own icon and timing.
 
