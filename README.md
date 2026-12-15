@@ -28,6 +28,14 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Status magic · Reading the battlefield
+
+[![Iron Vow lifts the Knight's defense, three enemies turn green under Toxic Volley, Cinder Chain spreads fire and the Archer parries a hex](assets/eduquest/status-magic.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/status-magic.mp4)
+
+**[Watch 11 combat moments with stereo sound · 00:53](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/status-magic.mp4)**
+
+At **00:15**, Toxic Volley poisons three enemies. Each counter tracks the hits still to come. At **00:36**, the Witch turns poison against you. Watch the blue shield absorb part of a hit at **00:47**, then look for the gold flash of a Perfect Parry at **00:51**.
+
 ### Hero spells　·　18 skills in Coven Grove
 
 **[▶ Watch all 18 skills with stereo sound · 00:39](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/hero-spells.mp4)**
