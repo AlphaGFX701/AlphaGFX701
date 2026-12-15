@@ -28,6 +28,12 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Enemy turns  /  21 attack effects
+
+Watch the Witch weave a hex, the Crimson Demon breathe fire, the Drowned Cantor send out sound waves and the Death Warden cast a chain. The camera follows the attack. A blue arc shows where a guard catches the hit.
+
+![Four in-game attacks, with direct hits on the Mage and Archer followed by two guarded hits](assets/eduquest/enemy-strikes.gif)
+
 ### 🌒 Field Bestiary　·　Four regions, 21 monsters
 
 Watch the Ember Skull open its jaw and the Rootbound Stag lower its antlers. Each creature has its own idle, attack, hit reaction and defeat animation.
