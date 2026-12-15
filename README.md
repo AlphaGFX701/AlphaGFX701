@@ -28,11 +28,15 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
-### Semester Gate · Dusk over the four islands
+### Sky-Island Academy · From the observatory to the aqueduct
+
+[![The five islands of the Academy, with the airship above the central square](assets/eduquest/academy-hd.png)](assets/eduquest/academy-hd.png)
+
+### Semester Gate · Four islands under one sky
 
 [![The four rotating islands at the Semester Gate](assets/eduquest/semester-gate.gif)](assets/eduquest/semester-gate.png)
 
-Watch the torchlight on the water in [The Bloodmoor](assets/eduquest/stage3-route.png) and look for the chapel windows in [The Shadow Realm](assets/eduquest/stage4-route.png).
+Enter a chapter to see the torchlight on the water in [The Bloodmoor](assets/eduquest/stage3-route.png) and look for the chapel windows in [The Shadow Realm](assets/eduquest/stage4-route.png).
 
 Hover over an island to turn it. In **The Verdant Maze**, follow the river crossing at **03** to the fork at **04**. The trail past **07** leads to the Coven Witch. [See the full map](assets/eduquest/verdant.png).
 
