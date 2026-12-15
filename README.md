@@ -28,15 +28,26 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
-### Enemy turns  /  21 attack effects
+### Combat audio　·　18 hero skills and 21 monster attacks
 
-**[▶ Hear all 21 enemy attacks · 00:56](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/monster-sound.mp4)**
+**[▶ Watch the in-game sound reel · 01:29 · Stereo](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/skill-voices.mp4)**
 
-Listen for the chains of the Death Warden and the submerged bells of the Drowned Cantor. The last two encounters show a perfect parry. Music is muted in this recording so you can hear each cast travel across the field.
+Listen for the Knight’s footsteps before Shield Bash, the three releases of Rapid Shot and the crackle after Fireball lands. Each skill has its own windup and impact. Protective spells sound as the ward forms.
 
-Watch the Witch weave a hex, the Crimson Demon breathe fire, the Drowned Cantor send out sound waves and the Death Warden cast a chain. The camera follows the attack. A blue arc shows where a guard catches the hit.
+| 00:00 | 00:13 | 00:25 | 00:38 |
+| --- | --- | --- | --- |
+| Knight | Archer | Mage | All 21 enemies |
 
-![Four in-game attacks, with direct hits on the Mage and Archer followed by two guarded hits](assets/eduquest/enemy-strikes.gif)
+[![The Coven Witch and Crimson Demon hit their targets before two guards catch the Drowned Cantor and Death Warden spells](assets/eduquest/enemy-strikes.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/skill-voices.mp4)
+
+The Witch’s sigil flashes before it crosses the field. A blue arc marks a successful guard. The clip uses the game’s sound effects with music muted.
+
+<details>
+<summary>Earlier sound study · Block and Perfect Parry</summary>
+
+[Hear all 21 enemy attacks and two perfect parries · 00:56](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/monster-sound.mp4)
+
+</details>
 
 ### 🌒 Field Bestiary　·　Four regions, 21 monsters
 
