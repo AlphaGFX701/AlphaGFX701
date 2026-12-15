@@ -28,6 +28,14 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
+### Answer in C · Parry on impact
+
+[![The Ink Sprite asks a C question, the Mage lands a Fireball, and the Archer and Knight counter on contact](assets/eduquest/parry-and-c.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/parry-and-c.mp4)
+
+**[Watch 12 combat moments with stereo sound · 00:48](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/parry-and-c.mp4)**
+
+At **00:06** and **00:10**, the same Fireball hits the Death Warden for **50** and **100**. The difference is one C answer. From **00:14**, listen for the six cues for buffs, debuffs, poison, burn, Block and Perfect Parry. At **00:34**, an early press lets a hex through. At **00:36**, the Archer catches it and fires back.
+
 ### Status magic · Reading the battlefield
 
 [![Iron Vow lifts the Knight's defense, three enemies turn green under Toxic Volley, Cinder Chain spreads fire and the Archer parries a hex](assets/eduquest/status-magic.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/status-magic.mp4)
