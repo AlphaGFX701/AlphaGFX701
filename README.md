@@ -28,31 +28,32 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
-[![EduQuest gameplay trailer. Parry the Death Warden, explore four islands and cast Fireball with C.](assets/eduquest/Trailer.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)
+[![Fly over Sky-Island Academy and the four 3D islands, cast Fireball and parry a three-hit combo.](assets/eduquest/Trailer.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)
 
-**[▶ Official Gameplay Trailer · 01:30 · 1080p with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)**
+**[▶ Official Gameplay Trailer · Skybound · 01:37 · 1080p with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)**
 
-0:00 Perfect Parry　·　0:06 [Academy](assets/eduquest/academy.png)　·　0:14 [Four regions](assets/eduquest/gate.png)　·　0:34 C challenge　·　0:43 Spellbook　·　1:03 Bosses
+0:00 [Sky-Island Academy](assets/eduquest/academy.png)　·　0:07 [Semester Gate](assets/eduquest/gate.png)　·　0:17 C challenge　·　0:23 Spellbook　·　0:37 Witch’s seal　·　1:24 Perfect Parry
 
-### Four regions of C
+### Four islands, four bosses
 
-Choose a landmark on the island, then press **M** to trace the same route on the illustrated map. Open a map below to see it at full size.
+Drag to orbit each island. Select a landmark to inspect the encounter before committing to a route.
 
-| I　The Verdant Maze | II　The Ashen Caverns |
+| I　The Verdant Maze · 0:10 | II　The Ashen Caverns · 0:43 |
 | :---: | :---: |
-| [![Waterfalls cross the pilgrim road to Coven Grove](assets/eduquest/map1.png)](assets/eduquest/map1.png) | [![Mine tracks and furnace bridges above the lava](assets/eduquest/map2.png)](assets/eduquest/map2.png) |
-| C foundations | Data types and operators |
-| **III　The Bloodmoor** | **IV　The Shadow Realm** |
-| [![A flooded village beneath Bloodmoon Keep](assets/eduquest/map3.png)](assets/eduquest/map3.png) | [![Bridges connect the floating towers of the citadel](assets/eduquest/map4.png)](assets/eduquest/map4.png) |
-| Conditions and loops | Arrays, strings and pointers |
+| [![Forest paths on both banks of the river](assets/eduquest/isle1.png)](assets/eduquest/isle1.png) | [![Rails circling the furnaces of the mine](assets/eduquest/isle2.png)](assets/eduquest/isle2.png) |
+| C foundations · Coven Witch | Data types and operators · Crimson Demon |
+| **III　The Bloodmoor · 0:58** | **IV　The Shadow Realm · 1:09** |
+| [![A red keep above the flooded village](assets/eduquest/isle3.png)](assets/eduquest/isle3.png) | [![The citadel above the city at night](assets/eduquest/isle4.png)](assets/eduquest/isle4.png) |
+| Conditions and loops · Bloodmoor Vampire | Arrays, strings and pointers · Shadow Archon |
 
 ### Write the spell. Turn the tide.
 
-A wrong answer gives the enemy a free hit and halves damage, healing and block strength for the turn. Answer correctly to keep full power. Listen for the two crystal notes, then choose your move.
+Answer correctly to keep full power. A mistake gives the enemy a free hit and halves damage, healing and block strength for that turn.
 
-| Ink Sprite reacts to a mistake | A Mage writes C to cast Fireball |
+| Break the Witch’s seal | Parry all three hits |
 | :---: | :---: |
-| ![The Ink Sprite speaks above its head as the half-power penalty appears](assets/eduquest/ink.png) | ![The spellbook shows the C editor and expected output](assets/eduquest/spellbook.png) |
+| [![A two-line C output challenge pauses the battle](assets/eduquest/seal.png)](assets/eduquest/seal.png) | [![The Knight triggers a Perfect Chain against the Death Warden](assets/eduquest/counter.png)](assets/eduquest/counter.png) |
+| Print two lines with `printf`, then [target the Briar Wisp](assets/eduquest/wisp.png). | Time each parry to earn a stronger counterattack. |
 
 ## ⚔ Arsenal
 
