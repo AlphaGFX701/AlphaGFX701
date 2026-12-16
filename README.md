@@ -34,6 +34,23 @@
 
 0:00 [Sky-Island Academy](assets/eduquest/academy.png)　·　0:07 [Semester Gate](assets/eduquest/gate.png)　·　0:17 C challenge　·　0:23 Spellbook　·　0:37 Witch’s seal　·　1:24 Perfect Parry
 
+### 📜 EduQuest Presentation　✦　Academy Archives
+
+**25% thesis progress · 15 slides · English**
+
+[![Preview of the EduQuest presentation](assets/eduquest/presentation-preview.jpg)](https://eduquest-presentation.vercel.app/)
+
+**[▶ Open the presentation](https://eduquest-presentation.vercel.app/)** · [Presentation repository](https://github.com/AlphaGFX701/EduQuest-Presentation)
+
+Follow a C question from the lesson to battle and back to Mira’s Bug Memory.
+
+| Academy records | Open |
+| --- | --- |
+| 🎤 English speaker script | [PDF](https://github.com/AlphaGFX701/EduQuest-Presentation/blob/main/Script.pdf) |
+| 📊 Lessons, questions and answers | [Excel](https://github.com/AlphaGFX701/EduQuest-Presentation/blob/main/Review25.xlsx) |
+| 🔍 Evidence for the 25% progress review | [PDF](https://github.com/AlphaGFX701/EduQuest-Presentation/blob/main/Audit25.pdf) |
+
+
 ### From a missed answer to Mira’s Bug Memory
 
 Which header declares `printf`? A wrong answer costs health and cuts power for one turn. The game explains the answer and saves the question for review at the Academy, even after a reload.
