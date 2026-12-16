@@ -28,37 +28,31 @@
 
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
-[![Sky-Island Academy with its observatory, bridges and waterfalls](assets/eduquest/Academy-1980.png)](assets/eduquest/Academy-1980.png)
+[![EduQuest gameplay trailer. Parry the Death Warden, explore four islands and cast Fireball with C.](assets/eduquest/Trailer.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)
 
-**[▶ Island tour · 0:25](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Island-Tour.mp4)　✦　[▶ Four battles · 0:31](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Counterplay.mp4)**
+**[▶ Official Gameplay Trailer · 01:30 · 1080p with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)**
 
-### Semester Gate　·　Four regions of C
+0:00 Perfect Parry　·　0:06 [Academy](assets/eduquest/academy.png)　·　0:14 [Four regions](assets/eduquest/gate.png)　·　0:34 C challenge　·　0:43 Spellbook　·　1:03 Bosses
 
-[![All four islands turning under the night sky](assets/eduquest/semester-gate.gif)](assets/eduquest/semester-gate.png)
+### Four regions of C
 
-Select a landmark on the island or switch to the illustrated route. Open any image below for a closer look.
+Choose a landmark on the island, then press **M** to trace the same route on the illustrated map. Open a map below to see it at full size.
 
-| Ⅰ　The Verdant Maze · C foundations | Ⅱ　The Ashen Caverns · Data and operators |
+| I　The Verdant Maze | II　The Ashen Caverns |
 | :---: | :---: |
-| [![Verdant river crossing](assets/eduquest/verdant.png)](assets/eduquest/verdant.png) | [![Mine railway](assets/eduquest/stage2-route.png)](assets/eduquest/stage2-route.png) |
-| [View forest route](assets/eduquest/atlas.png) | [View mine route](assets/eduquest/stage2-atlas.png) |
-| **Ⅲ　The Bloodmoor · Control flow** | **Ⅳ　The Shadow Realm · Arrays, strings and pointers** |
-| [![The flooded cathedral](assets/eduquest/stage3-wide.png)](assets/eduquest/stage3-wide.png) | [![Citadel at dusk](assets/eduquest/stage4-wide.png)](assets/eduquest/stage4-wide.png) |
-| [View marsh route](assets/eduquest/stage3-atlas.png) | [View citadel route](assets/eduquest/stage4-atlas.png) |
+| [![Waterfalls cross the pilgrim road to Coven Grove](assets/eduquest/map1.png)](assets/eduquest/map1.png) | [![Mine tracks and furnace bridges above the lava](assets/eduquest/map2.png)](assets/eduquest/map2.png) |
+| C foundations | Data types and operators |
+| **III　The Bloodmoor** | **IV　The Shadow Realm** |
+| [![A flooded village beneath Bloodmoon Keep](assets/eduquest/map3.png)](assets/eduquest/map3.png) | [![Bridges connect the floating towers of the citadel](assets/eduquest/map4.png)](assets/eduquest/map4.png) |
+| Conditions and loops | Arrays, strings and pointers |
 
-### A question before the strike
+### Write the spell. Turn the tide.
 
-The Ink Sprite catches the Knight with a wrong answer. Attack power drops by half, but a well-timed parry still turns the fight around.
+A wrong answer gives the enemy a free hit and halves damage, healing and block strength for the turn. Answer correctly to keep full power. Listen for the two crystal notes, then choose your move.
 
-| The Ink Sprite’s question | The Knight’s spellbook |
+| Ink Sprite reacts to a mistake | A Mage writes C to cast Fireball |
 | :---: | :---: |
-| ![Three choices in the forest](assets/eduquest/question.png) | ![Preparing a skill](assets/eduquest/stage3-spellbook.png) |
-
-[![Three timed parries against Death Warden](assets/eduquest/warden.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Counterplay.mp4)
-
-**[Watch with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Counterplay.mp4)**　·　0:00 Ink Sprite　·　0:08 Kiln Colossus　·　0:15 Drowned Cantor　·　0:22 Death Warden
-
-Watch the second hit at the flooded crossing. The Mage saves the last parry, but misses the full chain. In the final duel, the Knight catches all three hits and counters for 76 damage.
+| ![The Ink Sprite speaks above its head as the half-power penalty appears](assets/eduquest/ink.png) | ![The spellbook shows the C editor and expected output](assets/eduquest/spellbook.png) |
 
 ## ⚔ Arsenal
 
