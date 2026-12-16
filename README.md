@@ -34,6 +34,14 @@
 
 0:00 [Sky-Island Academy](assets/eduquest/academy.png)　·　0:07 [Semester Gate](assets/eduquest/gate.png)　·　0:17 C challenge　·　0:23 Spellbook　·　0:37 Witch’s seal　·　1:24 Perfect Parry
 
+### From a missed answer to Mira’s Bug Memory
+
+Which header declares `printf`? A wrong answer costs health and cuts power for one turn. The game explains the answer and saves the question for review at the Academy, even after a reload.
+
+| Stage 1 · Battle feedback | Academy · Review the same question |
+| :---: | :---: |
+| ![Pilgrim Gate shows the correct header and half power](assets/eduquest/turn-feedback.png) | ![Mira explains why printf needs stdio.h](assets/eduquest/bug-memory.png) |
+
 ### Four islands, four bosses
 
 Drag to orbit each island. Select a landmark to inspect the encounter before committing to a route.
