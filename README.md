@@ -32,7 +32,9 @@
 
 **[▶ Official Gameplay Trailer · Skybound · 01:37 · 1080p with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)**
 
-0:00 [Sky-Island Academy](assets/eduquest/academy.png)　·　0:07 [Semester Gate](assets/eduquest/gate.png)　·　0:17 C challenge　·　0:23 Spellbook　·　0:37 Witch’s seal　·　1:24 Perfect Parry
+0:00 [Sky-Island Academy](assets/eduquest/academy.png)　·　0:07 [Semester Gate](assets/eduquest/gate.png)　·　0:17 C challenge　·　0:23 Spellbook　·　0:37 Witch’s seal　·　1:24 [Perfect Parry](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Perfect-Parry.mp4)
+
+**Knight vs. Death Warden** · Time all three parries to land one 76-damage counter.
 
 ### 📜 EduQuest Presentation　✦　Academy Archives
 
