@@ -30,11 +30,19 @@
 
 [![Fly over Sky-Island Academy and the four 3D islands, cast Fireball and parry a three-hit combo.](assets/eduquest/Trailer.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)
 
-**[▶ Official Gameplay Trailer · Skybound · 01:37 · 1080p with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)**
+**[▶ Four Realms · Official Gameplay Trailer · 02:11 · 1080p with sound](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)**
 
-0:00 [Sky-Island Academy](assets/eduquest/academy.png)　·　0:07 [Semester Gate](assets/eduquest/gate.png)　·　0:17 C challenge　·　0:23 Spellbook　·　0:37 Witch’s seal　·　1:24 [Perfect Parry](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Perfect-Parry.mp4)
+Fly through Sky-Island Academy, then face four bosses. A correct C answer keeps your attack at full power. A wrong answer halves your attack, healing and block for the turn.
 
-**Knight vs. Death Warden** · Time all three parries to land one 76-damage counter.
+| Time | Destination | Watch for |
+| --- | --- | --- |
+| 0:05 | Sky-Island Academy | Semester Gate and the four islands |
+| 0:15 | The Verdant Maze | Dodge practice, a C question and the Witch’s seal |
+| 0:44 | The Ashen Caverns | Block two hits and unlock Tempered Guard |
+| 1:15 | The Bloodmoor | A wrong answer and a half-power attack |
+| 1:37 | The Shadow Realm | Arrow volley, array bounds and a three-hit counter |
+
+**[⚔ Replay Perfect Parry](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/Perfect-Parry.mp4)** · Three parries, one 76-damage counter.
 
 ### 📜 EduQuest Presentation　✦　Academy Archives
 
