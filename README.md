@@ -50,7 +50,9 @@ Fly through Sky-Island Academy, then face four bosses. A correct C answer keeps 
 
 [![Preview of the EduQuest presentation](assets/eduquest/presentation-preview.jpg)](https://eduquest-presentation.vercel.app/)
 
-**[▶ Open the presentation](https://eduquest-presentation.vercel.app/)** · [Presentation repository](https://github.com/AlphaGFX701/EduQuest-Presentation)
+**[▶ เปิดสไลด์บน Vercel](https://eduquest-presentation.vercel.app/)** · **[⬇ ดาวน์โหลดชุดพรีเซนต์ฉบับวิดีโอใหม่ (ZIP)](https://github.com/AlphaGFX701/EduQuest-Presentation/releases/download/presentation-25-four-realms/EduQuest-Presentation-25.zip?download=1)**
+
+ใน ZIP มีสไลด์ HTML พร้อมเทรลเลอร์ Four Realms, บทพูดอังกฤษ 10 นาที, โพยตอบกรรมการ, Excel หลักฐานและเฉลย และเล่มปริญญานิพนธ์ หลังแตกไฟล์ให้เปิด `01 เปิดสไลด์.html`
 
 Follow a C question from the lesson to battle and back to Mira’s Bug Memory.
 
