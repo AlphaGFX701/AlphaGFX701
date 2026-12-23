@@ -26,6 +26,22 @@
 
 ### 🏯 EduQuest　✦　Code & Magic Academy
 
+#### 🛡️ The Ink Trials　·　50% milestone update
+
+**176 core questions　·　4 regions　·　16 secret trials**
+
+Train with the Ink Sprite. Dodge the first strike, block the next, then time a parry. Every area has its own set of C questions. Defeat a wave early and the next one carries on where you left off.
+
+| 🌿 Scribe Trail | ⚔️ Knight in battle | 🔮 Coven Grove |
+| :---: | :---: | :---: |
+| [![Ink Sprite lesson](assets/eduquest/course50.png)](assets/eduquest/course50.png) | [![Knight ready to block](assets/eduquest/battle50.png)](assets/eduquest/battle50.png) | [![C question and progress at the Witch](assets/eduquest/questions50.png)](assets/eduquest/questions50.png) |
+
+| 🔥 Ashen Caverns · 48 | 🌙 Bloodmoor · 48 | 🗝 Shadow Realm · 32 |
+| :---: | :---: | :---: |
+| [![Mage and the Crimson Demon](assets/eduquest/stage2-course.png)](assets/eduquest/stage2-course.png) | [![Archer and the Vampire](assets/eduquest/stage3-course.png)](assets/eduquest/stage3-course.png) | [![Knight and the Shadow Archon](assets/eduquest/stage4-course.png)](assets/eduquest/stage4-course.png) |
+
+[**Bug Memory**](assets/eduquest/review50.png) keeps missed questions for a second try after the boss. Clear the Shadow Realm to unlock **Secret Chapter · Pointers** in the Academy menu.
+
 > “ถ้าโค้ดเพียงบรรทัดเดียว กลายเป็นลูกไฟได้ล่ะ?”　— Mira
 
 [![Fly over Sky-Island Academy and the four 3D islands, cast Fireball and parry a three-hit combo.](assets/eduquest/Trailer.gif)](https://github.com/AlphaGFX701/AlphaGFX701/raw/refs/heads/main/assets/eduquest/EduQuest-Official-Trailer-1080p.mp4)
