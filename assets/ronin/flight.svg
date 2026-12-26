@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>flight</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M15 2h2v4h2v8h3v3h3v2h4v7h-5v-2h-5v3h-6v-3H8v2H3v-7h4v-2h3v-3h3V6h2Z" fill="#85e3ff"/>
+<path d="M14 14h4v6h-4Z M11 27h2v4h-2ZM19 27h2v4h-2Z" fill="#ffcc76"/>
+</g></svg>

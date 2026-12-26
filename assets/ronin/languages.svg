@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="218" viewBox="0 0 400 218">
+<title>Most used languages</title>
+<rect x="1" y="1" rx="12" width="398" height="216" fill="#0a162c" stroke="#315272"/><path d="M27 20l2.6999999999999997 6.3 6.3 2.6999999999999997 -6.3 2.6999999999999997 -2.6999999999999997 6.3 -2.6999999999999997 -6.3 -6.3 -2.6999999999999997 6.3 -2.6999999999999997Z" fill="#85e3ff"/>
+<text x="46" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#eef5ff">Most used languages</text>
+<rect x="20" y="54" width="360" height="1" fill="#2a405c"/><path d="M350 24h5l-5 10h-5Z" fill="#37516a"/>
+<path d="M360 24h5l-5 10h-5Z" fill="#37516a"/>
+<path d="M370 24h5l-5 10h-5Z" fill="#85e3ff"/>
+<rect x="20.00" y="75" width="237.77" height="14" fill="#85e3ff"/><rect x="20" y="112" width="10" height="10" fill="#85e3ff"/><text x="36" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#eef5ff">TypeScript</text>
+<text x="189" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#85e3ff">66.0%</text>
+<rect x="257.77" y="75" width="40.63" height="14" fill="#c0a4ff"/><rect x="209" y="112" width="10" height="10" fill="#c0a4ff"/><text x="225" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#eef5ff">CSS</text>
+<text x="378" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#c0a4ff">11.3%</text>
+<rect x="298.40" y="75" width="36.37" height="14" fill="#ff8a78"/><rect x="20" y="146" width="10" height="10" fill="#ff8a78"/><text x="36" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#eef5ff">HTML</text>
+<text x="189" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#ff8a78">10.1%</text>
+<rect x="334.77" y="75" width="32.26" height="14" fill="#ffcc76"/><rect x="209" y="146" width="10" height="10" fill="#ffcc76"/><text x="225" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#eef5ff">JavaScript</text>
+<text x="378" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#ffcc76">9.0%</text>
+<rect x="367.02" y="75" width="10.30" height="14" fill="#81e2c0"/><rect x="20" y="180" width="10" height="10" fill="#81e2c0"/><text x="36" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#eef5ff">Python</text>
+<text x="189" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#81e2c0">2.9%</text>
+<rect x="377.32" y="75" width="2.68" height="14" fill="#a1bdd8"/><rect x="209" y="180" width="10" height="10" fill="#a1bdd8"/><text x="225" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#eef5ff">Other</text>
+<text x="378" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="end" fill="#a1bdd8">0.7%</text>
+</svg>

@@ -2,9 +2,20 @@
   <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley.">
 </p>
 
-<h1 align="center">AlphaGFX701</h1>
-<p align="center"><em>The wind guides my blade. Curiosity guides my code.</em><br>
-I build browser games and tools for players.</p>
+<h1 align="center">🍃 AlphaGFX701 · The Wandering Blade</h1>
+<p align="center"><em>The wind guides my blade. Curiosity guides my code.</em></p>
+<p align="center">
+  <a href="#featured-quests">⚔️ Projects</a> ·
+  <a href="#side-quests">📜 Quest log</a> ·
+  <a href="#arsenal">🛠️ Arsenal</a> ·
+  <a href="#trophy-hall">🏆 Trophies</a> ·
+  <a href="#github-analytics">📊 Stats</a>
+</p>
+
+<p align="center">I build browser games, learning tools and extensions for players.<br>
+My favorite part is getting the timing right, from a last-second parry to a reminder before a free game expires.</p>
+
+<h2 align="center"><img src="assets/ronin/gate.svg" width="32" alt="" align="middle"> Featured quests</h2>
 
 <table>
 <tr>
@@ -21,18 +32,69 @@ I build browser games and tools for players.</p>
 </tr>
 </table>
 
-<h3 align="center"><img src="assets/wind.svg" width="62" alt="" align="middle"> Side quests <img src="assets/wind.svg" width="62" alt="" align="middle"></h3>
 <p align="center">
-  <a href="https://github.com/AlphaGFX701/Hanuman-vs-Ramayana">Hanuman vs Ramayana</a> ·
-  <a href="https://github.com/AlphaGFX701/Apex_Striker_Neckhurt">Apex Striker</a> ·
-  <a href="https://github.com/AlphaGFX701/MobileApp">MobileApp</a>
+  🎁 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/latest"><strong>Get FilmJaek</strong></a> · Chrome, Edge &amp; Firefox
+</p>
+
+<h2 align="center"><img src="assets/ronin/moon.svg" width="32" alt="" align="middle"> About me</h2>
+
+- 🎮 **What I enjoy** · Mixing pixel art with 3D worlds and finding new uses for familiar controls. Sometimes the whole phone is the controller.
+- 📚 **What I'm learning** · How to combine React interfaces with Three.js scenes so players can read a fight at a glance.
+- 🧩 **What I want to build next** · More ways to learn by playing. I like the idea of a coding mistake becoming the next puzzle.
+
+<h2 align="center"><img src="assets/ronin/scroll.svg" width="32" alt="" align="middle"> Side quests</h2>
+
+<table>
+<tr><th align="left">Quest</th><th align="left">How to play</th></tr>
+<tr><td width="36%"><img src="assets/ronin/flight.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Apex_Striker_Neckhurt"><strong>Apex Strikers</strong></a><br><sub>TypeScript</sub></td><td width="64%">Tilt to fly, flick to warp and shake to fire an EMP.</td></tr>
+<tr><td width="36%"><img src="assets/ronin/fire.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Hanuman-vs-Ramayana"><strong>Hanuman vs Ramayana</strong></a><br><sub>HTML</sub></td><td width="64%">Dodge a rain of fireballs as a 2D hero in a 3D arena.</td></tr>
+<tr><td width="36%"><img src="assets/ronin/sprout.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Farm"><strong>Mini Farm Island 3D</strong></a><br><sub>HTML</sub></td><td width="64%">Grow crops and raise animals on a floating island.</td></tr>
+</table>
+
+<p align="center"><img src="assets/ronin/book.svg" width="24" alt="" align="middle"> <a href="https://github.com/AlphaGFX701?tab=repositories"><strong>Browse all public repositories →</strong></a></p>
+
+<h2 align="center"><img src="assets/ronin/shuriken.svg" width="32" alt="" align="middle"> Arsenal</h2>
+
+<p align="center">
+  <strong>🌱 Foundations</strong><br>
+  <img src="assets/tool-html5.svg" alt="HTML5"> <img src="assets/tool-css.svg" alt="CSS"> <img src="assets/tool-javascript.svg" alt="JavaScript"> <img src="assets/tool-typescript.svg" alt="TypeScript">
+</p>
+<p align="center">
+  <strong>🌌 Game development &amp; interfaces</strong><br>
+  <img src="assets/tool-react.svg" alt="React"> <img src="assets/tool-threedotjs.svg" alt="Three.js">
+</p>
+<p align="center">
+  <strong>⚙️ Workflow</strong><br>
+  <img src="assets/tool-vite.svg" alt="Vite"> <img src="assets/tool-vitest.svg" alt="Vitest"> <img src="assets/tool-git.svg" alt="Git">
+</p>
+
+<h2 align="center"><img src="assets/ronin/cup.svg" width="32" alt="" align="middle"> Trophy hall</h2>
+
+<p align="center">
+  <strong>✨ Achievement unlocked · YOLO ✨</strong><br>
+  <img src="assets/ronin/laurel-left.svg" width="23%" alt="" align="middle">
+  <a href="https://github.com/AlphaGFX701?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="112" alt="GitHub YOLO achievement" align="middle"></a>
+  <img src="assets/ronin/laurel-right.svg" width="23%" alt="" align="middle"><br>
+  Merged a pull request without a review.<br>
+  <a href="https://github.com/AlphaGFX701?tab=achievements">View GitHub achievements →</a>
+</p>
+
+<h2 align="center"><img src="assets/ronin/chart.svg" width="32" alt="" align="middle"> GitHub analytics</h2>
+
+<p align="center">
+  <img src="assets/ronin/stats.svg" width="400" alt="25 public repositories, 207 contributions in the past year, 12 languages and 1 star received">
+  <img src="assets/ronin/languages.svg" width="400" alt="Most used languages by code size, led by TypeScript, CSS, HTML, JavaScript and Python">
+</p>
+
+<h3 align="center">🏮 Contribution trail</h3>
+<p align="center">
+  <img src="assets/ronin/trail.svg" width="100%" alt="Monthly contributions in 2026. July 15, August 60, September 14, October 21, November 15, December 82 through the 26th."><br>
+  <sub>December 26, 2026 snapshot · Language shares by bytes in public repositories.<br>
+  The chart shows monthly contributions from July through December 26.</sub>
 </p>
 
 <p align="center">
-  <img src="assets/tool-typescript.svg" alt="TypeScript">
-  <img src="assets/tool-react.svg" alt="React">
-  <img src="assets/tool-threedotjs.svg" alt="Three.js">
-  <img src="assets/tool-vite.svg" alt="Vite">
-  <img src="assets/tool-vitest.svg" alt="Vitest">
-  <img src="assets/tool-git.svg" alt="Git">
+  <img src="assets/wind.svg" width="14%" alt="" align="middle">
+  <a href="https://github.com/AlphaGFX701/AlphaGFX701/issues/new">💬 Suggest a game mechanic</a> · <a href="#featured-quests">Back to quests ↑</a>
+  <img src="assets/wind.svg" width="14%" alt="" align="middle">
 </p>

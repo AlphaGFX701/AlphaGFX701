@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>chart</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M3 18h6v10H3ZM13 12h6v16h-6ZM23 5h6v23h-6Z" fill="#81e2c0"/>
+<path d="M7 2h2v4h4v2H9v4H7V8H3V6h4Z" fill="#ffcc76"/>
+</g></svg>

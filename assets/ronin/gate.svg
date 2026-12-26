@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>gate</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M1 3h4v2h22V3h4v5h-3v2h-4v19h-4V10h-8v19H8V10H4V8H1Z" fill="#ff8a78"/>
+<path d="M3 14h26v3H3ZM14 9h4v5h-4Z" fill="#ffcc76"/>
+</g></svg>

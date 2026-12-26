@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>sprout</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M3 6h8v2h3v3h2v6h1v-7h2V7h3V5h8v7h-2v3h-4v2h-5v3h-2v6h-3v-8H8v-2H5v-3H3Z" fill="#81e2c0"/>
+<path d="M5 28h3v-3h5v-2h6v2h5v3h3v2H5Z" fill="#ffcc76"/>
+</g></svg>

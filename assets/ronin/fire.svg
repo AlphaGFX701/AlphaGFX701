@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>fire</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M12 1h3v3h4v4h3v5h3V9h2v6h2v8h-3v4h-4v2H10v-2H6v-4H3v-9h3v-4h2v6h3v-5h3V6h-2Z" fill="#ff8a78"/>
+<path d="M15 14h3v5h3v4h1v3h-3v3h-7v-3h-2v-5h3v-3h2Z" fill="#ffcc76"/>
+</g></svg>

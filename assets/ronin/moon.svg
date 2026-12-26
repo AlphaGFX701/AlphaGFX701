@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>moon</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M11 2h8v2h-4v3h-3v9h2v4h4v2h8v-2h3v4h-3v3h-4v2H10v-3H6v-4H3V10h3V6h5Z" fill="#ffcc76"/>
+<path d="M22 4h2v4h4v2h-4v4h-2v-4h-4V8h4Z" fill="#ffcc76"/>
+</g></svg>

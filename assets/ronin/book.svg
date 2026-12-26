@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+<title>book</title>
+<path d="M4 0h32v4h4v32h-4v4H4v-4H0V4h4Z" fill="#0a162c"/>
+<g transform="translate(4 4)"><path d="M3 5h10v2h6V5h10v20H19v2h-6v-2H3Z" fill="#85e3ff"/>
+<path d="M15 8h2v16h-2ZM6 11h6v2H6ZM20 11h6v2h-6ZM6 16h6v2H6ZM20 16h6v2h-6Z" fill="#0a162c"/>
+</g></svg>
