@@ -1,10 +1,14 @@
 <p align="center">
-  <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley.">
+  <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley."><img src="assets/ionia/windborne.svg" width="100%" alt="Yasuo · The Unforgiven">
 </p>
 
-<h1 align="center">🍃 AlphaGFX701 · The Wandering Blade</h1>
-<p align="center"><em>The wind guides my blade. Curiosity guides my code.</em></p>
 <p align="center">
+  <sub><strong>🌸 Homeland · Ionia</strong>　 <strong>⚔️ Fighter / Assassin</strong></sub><br>
+  <em>I am Yasuo. I can command the wind. I’m still learning to live with the silence after a duel.</em>
+</p>
+
+<p align="center">
+  <a href="#user-content--way-of-the-wanderer">🍃 My story</a> ·
   <a href="#user-content--featured-quests">⚔️ Projects</a> ·
   <a href="#user-content--side-quests">📜 Quest log</a> ·
   <a href="#user-content--arsenal">🛠️ Arsenal</a> ·
@@ -12,8 +16,7 @@
   <a href="#user-content--github-analytics">📊 Stats</a>
 </p>
 
-<p align="center">I build browser games, learning tools and extensions for players.<br>
-My favorite part is getting the timing right, from a last-second parry to a reminder before a free game expires.</p>
+<p align="center"><sub>AlphaGFX701 · <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/">League of Legends fan profile</a></sub></p>
 
 <h2 align="center"><img src="assets/ronin/gate.svg" width="32" alt="" align="middle"> Featured quests</h2>
 
@@ -36,7 +39,40 @@ My favorite part is getting the timing right, from a last-second parry to a remi
   🎁 <a href="https://github.com/AlphaGFX701/FilmJaek/releases/latest"><strong>Get FilmJaek</strong></a> · Chrome, Edge &amp; Firefox
 </p>
 
-<h2 align="center"><img src="assets/ronin/moon.svg" width="32" alt="" align="middle"> About me</h2>
+<h2 align="center"><img src="assets/ronin/moon.svg" width="32" alt="" align="middle"> Way of the Wanderer</h2>
+
+<img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yasuo.png" align="left" width="88" alt="Yasuo from League of Legends">
+
+My master died while I was away from my post. They blamed me. When my half-brother [Yone](https://www.leagueoflegends.com/en-us/champions/yone/) tracked me down, I drew my sword against him. I won that duel. I wish I hadn’t.
+
+The truth about my master finally came out. It cleared my name, but I still carry the weight of that day. So I walk the roads of Ionia, listening for the wind.
+
+<table>
+<tr>
+<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/passive/Yasuo_Passive.png" width="64" alt="Way of the Wanderer" title="Way of the Wanderer"><br><kbd>P</kbd></td>
+<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoQ1Wrapper.png" width="64" alt="Steel Tempest" title="Steel Tempest"><br><kbd>Q</kbd></td>
+<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoW.png" width="64" alt="Wind Wall" title="Wind Wall"><br><kbd>W</kbd></td>
+<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoE.png" width="64" alt="Sweeping Blade" title="Sweeping Blade"><br><kbd>E</kbd></td>
+<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoR.png" width="64" alt="Last Breath" title="Last Breath"><br><kbd>R</kbd></td>
+</tr>
+</table>
+
+<p align="center"><em>Two clean thrusts. On the third, a whirlwind. I follow it into the sky.</em><br><sub>Portrait and ability icons by Riot Games · <a href="https://developer.riotgames.com/docs/lol#data-dragon">Data Dragon</a></sub></p>
+
+<details>
+<summary><strong>🍃 My techniques · Passive, Q, W, E and R</strong></summary>
+
+- **Passive · Way of the Wanderer** — Moving builds Flow. At full Flow, a hit from a champion or monster triggers my shield.
+- **Q · Steel Tempest** — Two successful thrusts in quick succession let me send a whirlwind through my opponents on the third.
+- **W · Wind Wall** — I raise a gust that stops incoming projectiles.
+- **E · Sweeping Blade** — I dash through an enemy. If I thrust mid-dash, the blade sweeps a circle around me.
+- **R · Last Breath** — I close the distance to an airborne champion and strike while they hang in the air.
+
+</details>
+
+<h3 align="center">🎮 Behind the blade · AlphaGFX701</h3>
+
+I build browser games, learning tools and extensions for players. In a game, a split second can decide a parry. In FilmJaek, the timing that matters is getting a reminder before a giveaway ends.
 
 - 🎮 **What I enjoy** · Mixing pixel art with 3D worlds and finding new uses for familiar controls. Sometimes the whole phone is the controller.
 - 📚 **What I'm learning** · How to combine React interfaces with Three.js scenes so players can read a fight at a glance.

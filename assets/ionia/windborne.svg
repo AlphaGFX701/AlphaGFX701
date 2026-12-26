@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184">
+<title>Yasuo · The Unforgiven</title>
+<defs>
+<linearGradient id="night" x2="0" y2="1"><stop stop-color="#081122"/><stop offset="1" stop-color="#102747"/></linearGradient>
+<linearGradient id="ink" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".73" stop-color="#d5f5ff"/><stop offset="1" stop-color="#84b6d0"/></linearGradient>
+<g id="flower"><path transform="rotate(0)" d="M0 1 Q-10 -4 -5 -13 L-1 -15 0 -11 2 -15 Q11 -10 4 -2Z" fill="currentColor"/><path transform="rotate(72)" d="M0 1 Q-10 -4 -5 -13 L-1 -15 0 -11 2 -15 Q11 -10 4 -2Z" fill="currentColor"/><path transform="rotate(144)" d="M0 1 Q-10 -4 -5 -13 L-1 -15 0 -11 2 -15 Q11 -10 4 -2Z" fill="currentColor"/><path transform="rotate(216)" d="M0 1 Q-10 -4 -5 -13 L-1 -15 0 -11 2 -15 Q11 -10 4 -2Z" fill="currentColor"/><path transform="rotate(288)" d="M0 1 Q-10 -4 -5 -13 L-1 -15 0 -11 2 -15 Q11 -10 4 -2Z" fill="currentColor"/><circle r="3" fill="#ffdd90"/></g>
+<g id="bough"><path d="M-7 117L16 78 42 63 66 36 88 28 133 17 154 17 124 22 91 34 74 41 49 70 22 87 0 131Z" fill="#472c49"/>
+<path d="M0 104L17 76 44 60 28 33 0 19V8L33 30 41 42 54 22 85 8 58 25 45 48 48 54 68 33 102 24 80 15 106 23 152 15 96 29 73 38 49 62 48 73 93 78 57 79 40 68 23 80 0 119Z" fill="#86516a"/>
+<use href="#flower" transform="translate(10 69) rotate(0) scale(1.35)" color="#ee8c9e"/><use href="#flower" transform="translate(24 62) rotate(39) scale(0.78)" color="#fbc6c5"/><use href="#flower" transform="translate(46 52) rotate(78) scale(1)" color="#cf647d"/><use href="#flower" transform="translate(59 40) rotate(117) scale(0.74)" color="#ee8c9e"/><use href="#flower" transform="translate(69 51) rotate(156) scale(0.48)" color="#fbc6c5"/><use href="#flower" transform="translate(93 30) rotate(195) scale(0.88)" color="#cf647d"/><use href="#flower" transform="translate(106 39) rotate(234) scale(0.52)" color="#ee8c9e"/><use href="#flower" transform="translate(125 22) rotate(273) scale(0.71)" color="#fbc6c5"/><use href="#flower" transform="translate(148 20) rotate(312) scale(0.42)" color="#cf647d"/><use href="#flower" transform="translate(38 14) rotate(351) scale(0.82)" color="#ee8c9e"/><use href="#flower" transform="translate(24 7) rotate(390) scale(0.5)" color="#fbc6c5"/><use href="#flower" transform="translate(75 11) rotate(429) scale(0.51)" color="#cf647d"/><use href="#flower" transform="translate(10 109) rotate(468) scale(0.66)" color="#ee8c9e"/><use href="#flower" transform="translate(63 82) rotate(507) scale(0.57)" color="#fbc6c5"/><use href="#flower" transform="translate(88 79) rotate(546) scale(0.37)" color="#cf647d"/>
+<path d="M119 66Q160 41 239 43L216 39 277 41Q168 46 119 66M115 64L178 53 161 59Z" fill="#365370"/>
+<path d="M100 91Q250 27 311 56Q276 46 224 59L246 51Q178 61 100 91Z" fill="#5285a1"/>
+<path d="M197 74L285 60 267 64 322 59 249 69 265 65Z" fill="#91cfe0"/>
+<path transform="translate(164 43) rotate(-22)" d="M0 0Q6 -8 17 -4Q10 4 0 0" fill="#f590a1"/><path transform="translate(186 13) rotate(3)" d="M0 0Q6 -8 17 -4Q10 4 0 0" fill="#f590a1"/><path transform="translate(285 33) rotate(28)" d="M0 0Q6 -8 17 -4Q10 4 0 0" fill="#f590a1"/><path transform="translate(110 109) rotate(53)" d="M0 0Q6 -8 17 -4Q10 4 0 0" fill="#f590a1"/><path transform="translate(213 78) rotate(78)" d="M0 0Q6 -8 17 -4Q10 4 0 0" fill="#f590a1"/><path transform="translate(308 130) rotate(103)" d="M0 0Q6 -8 17 -4Q10 4 0 0" fill="#f590a1"/></g>
+<pattern id="wave" width="72" height="36" patternUnits="userSpaceOnUse">
+<g fill="#0d213c" stroke="#204564" stroke-width="1.4">
+<circle cx="0" cy="18" r="36"/><circle cx="0" cy="18" r="29"/><circle cx="0" cy="18" r="22"/><circle cx="0" cy="18" r="15"/><circle cx="0" cy="18" r="8"/><circle cx="72" cy="18" r="36"/><circle cx="72" cy="18" r="29"/><circle cx="72" cy="18" r="22"/><circle cx="72" cy="18" r="15"/><circle cx="72" cy="18" r="8"/><circle cx="36" cy="36" r="36"/><circle cx="36" cy="36" r="29"/><circle cx="36" cy="36" r="22"/><circle cx="36" cy="36" r="15"/><circle cx="36" cy="36" r="8"/><circle cx="0" cy="54" r="36"/><circle cx="0" cy="54" r="29"/><circle cx="0" cy="54" r="22"/><circle cx="0" cy="54" r="15"/><circle cx="0" cy="54" r="8"/><circle cx="72" cy="54" r="36"/><circle cx="72" cy="54" r="29"/><circle cx="72" cy="54" r="22"/><circle cx="72" cy="54" r="15"/><circle cx="72" cy="54" r="8"/>
+</g></pattern>
+</defs>
+<rect width="1000" height="184" fill="url(#night)"/>
+<path d="M0 163Q125 100 294 157T680 149Q870 108 1000 151V184H0Z" fill="url(#wave)" opacity=".68"/>
+<use href="#bough"/><use href="#bough" transform="translate(1000 0) scale(-1 1)"/>
+
+<g transform="translate(46,138) rotate(-11)">
+<path d="M82 -6Q211 -1 265 -18L253 -6Q193 10 82 7Z" fill="#c6f7ff"/><path d="M84 -4Q204 0 260 -15Q215 -1 84 3Z" fill="#5388ae"/>
+<path d="M1 -6H76V6H1Z" fill="#18304f" stroke="#6395af" stroke-width="1.5"/>
+<path d="M6 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M16 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M26 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M36 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M46 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M56 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M66 0l5 -4 5 4 -5 4Z" fill="#85cde5"/>
+<path d="M0 -7h6V7H0ZM69 -8h6V8h-6ZM81 -7h9V7h-9Z" fill="#e7a957"/>
+<path d="M75 -16l3 -4 3 4v32l-3 4 -3 -4Z" fill="#ffd58a"/>
+<path d="M8 4Q1 18 -18 17L-6 20 -22 27Q10 23 8 4Z" fill="#cf4c56"/>
+</g><g transform="translate(1000 0) scale(-1 1)">
+<g transform="translate(46,138) rotate(-11)">
+<path d="M81 -8 Q202 -4 252 -15L252 -1Q175 10 81 8Z" fill="#2d496b" stroke="#688bad" stroke-width="2"/><path d="M242 -13l11 -3v16l-11 2Z" fill="#fccc7e"/>
+<path d="M1 -6H76V6H1Z" fill="#18304f" stroke="#6395af" stroke-width="1.5"/>
+<path d="M6 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M16 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M26 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M36 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M46 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M56 0l5 -4 5 4 -5 4Z" fill="#85cde5"/><path d="M66 0l5 -4 5 4 -5 4Z" fill="#85cde5"/>
+<path d="M0 -7h6V7H0ZM69 -8h6V8h-6ZM81 -7h9V7h-9Z" fill="#e7a957"/>
+<path d="M75 -16l3 -4 3 4v32l-3 4 -3 -4Z" fill="#ffd58a"/>
+<path d="M8 4Q1 18 -18 17L-6 20 -22 27Q10 23 8 4Z" fill="#cf4c56"/>
+</g></g>
+<path d="M340 22H475L484 24H341ZM660 22H525L516 24H659ZM500 12l12 11 -12 11 -12 -11Z" fill="#d69f59"/>
+<path d="M500 16l7 7 -7 7 -7 -7Z" fill="#ffe5a8"/>
+<text x="506" y="110" font-family="Georgia,Times New Roman,serif" font-size="90" letter-spacing="11" font-weight="bold" fill="url(#ink)" text-anchor="middle">YASUO</text>
+<text x="502" y="151" font-family="Georgia,serif" font-size="27" letter-spacing="5" font-weight="bold" fill="#ffcf83" text-anchor="middle">THE UNFORGIVEN</text>
+<path d="M0 182H1000" stroke="#c99760" stroke-width="3"/>
+</svg>
