@@ -5,11 +5,11 @@
 <h1 align="center">🍃 AlphaGFX701 · The Wandering Blade</h1>
 <p align="center"><em>The wind guides my blade. Curiosity guides my code.</em></p>
 <p align="center">
-  <a href="#featured-quests">⚔️ Projects</a> ·
-  <a href="#side-quests">📜 Quest log</a> ·
-  <a href="#arsenal">🛠️ Arsenal</a> ·
-  <a href="#trophy-hall">🏆 Trophies</a> ·
-  <a href="#github-analytics">📊 Stats</a>
+  <a href="#-featured-quests">⚔️ Projects</a> ·
+  <a href="#-side-quests">📜 Quest log</a> ·
+  <a href="#-arsenal">🛠️ Arsenal</a> ·
+  <a href="#-trophy-hall">🏆 Trophies</a> ·
+  <a href="#-github-analytics">📊 Stats</a>
 </p>
 
 <p align="center">I build browser games, learning tools and extensions for players.<br>
@@ -46,9 +46,9 @@ My favorite part is getting the timing right, from a last-second parry to a remi
 
 <table>
 <tr><th align="left">Quest</th><th align="left">How to play</th></tr>
-<tr><td width="36%"><img src="assets/ronin/flight.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Apex_Striker_Neckhurt"><strong>Apex Strikers</strong></a><br><sub>TypeScript</sub></td><td width="64%">Tilt to fly, flick to warp and shake to fire an EMP.</td></tr>
-<tr><td width="36%"><img src="assets/ronin/fire.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Hanuman-vs-Ramayana"><strong>Hanuman vs Ramayana</strong></a><br><sub>HTML</sub></td><td width="64%">Dodge a rain of fireballs as a 2D hero in a 3D arena.</td></tr>
-<tr><td width="36%"><img src="assets/ronin/sprout.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Farm"><strong>Mini Farm Island 3D</strong></a><br><sub>HTML</sub></td><td width="64%">Grow crops and raise animals on a floating island.</td></tr>
+<tr><td width="300"><img src="assets/ronin/flight.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Apex_Striker_Neckhurt"><strong>Apex Strikers</strong></a><br><sub>TypeScript</sub></td><td width="600">Tilt to fly, flick to warp and shake to fire an EMP.</td></tr>
+<tr><td width="300"><img src="assets/ronin/fire.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Hanuman-vs-Ramayana"><strong>Hanuman vs Ramayana</strong></a><br><sub>HTML</sub></td><td width="600">Dodge a rain of fireballs as a 2D hero in a 3D arena.</td></tr>
+<tr><td width="300"><img src="assets/ronin/sprout.svg" width="28" alt="" align="middle"> <a href="https://github.com/AlphaGFX701/Farm"><strong>Mini Farm Island 3D</strong></a><br><sub>HTML</sub></td><td width="600">Grow crops and raise animals on a floating island.</td></tr>
 </table>
 
 <p align="center"><img src="assets/ronin/book.svg" width="24" alt="" align="middle"> <a href="https://github.com/AlphaGFX701?tab=repositories"><strong>Browse all public repositories →</strong></a></p>
@@ -95,6 +95,6 @@ My favorite part is getting the timing right, from a last-second parry to a remi
 
 <p align="center">
   <img src="assets/wind.svg" width="14%" alt="" align="middle">
-  <a href="https://github.com/AlphaGFX701/AlphaGFX701/issues/new">💬 Suggest a game mechanic</a> · <a href="#featured-quests">Back to quests ↑</a>
+  <a href="https://github.com/AlphaGFX701/AlphaGFX701/issues/new">💬 Suggest a game mechanic</a> · <a href="#-featured-quests">Back to quests ↑</a>
   <img src="assets/wind.svg" width="14%" alt="" align="middle">
 </p>
