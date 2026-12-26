@@ -42,7 +42,7 @@
 <h2 align="center"><img src="assets/ronin/moon.svg" width="32" alt="" align="middle"> Way of the Wanderer</h2>
 
 <p align="center">
-  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="assets/ionia/dragon.jpg" width="100%" alt="Truth Dragon Yasuo beneath autumn branches"></a>
+  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ionia/dragon.jpg"><img src="assets/ionia/dragon.gif" width="100%" alt="Truth Dragon Yasuo in an autumn wind, with golden light along his sword and the dragon on his arm."></picture></a>
 </p>
 
 <p align="center"><em>They cleared my name. I still hear my brother’s blade in the wind.</em></p>
