@@ -73,16 +73,12 @@
 <h2 align="center"><img src="assets/ronin/shuriken.svg" width="32" alt="" align="middle"> Arsenal</h2>
 
 <p align="center">
-  <strong>🌱 Foundations</strong><br>
-  <img src="assets/tool-html5.svg" alt="HTML5"> <img src="assets/tool-css.svg" alt="CSS"> <img src="assets/tool-javascript.svg" alt="JavaScript"> <img src="assets/tool-typescript.svg" alt="TypeScript">
-</p>
-<p align="center">
-  <strong>🌌 Game development &amp; interfaces</strong><br>
-  <img src="assets/tool-react.svg" alt="React"> <img src="assets/tool-threedotjs.svg" alt="Three.js">
-</p>
-<p align="center">
-  <strong>⚙️ Workflow</strong><br>
-  <img src="assets/tool-vite.svg" alt="Vite"> <img src="assets/tool-vitest.svg" alt="Vitest"> <img src="assets/tool-git.svg" alt="Git">
+  <picture>
+    <source media="(max-width: 979px) and (prefers-reduced-motion: reduce)" srcset="assets/ronin/arsenal-compact-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ronin/arsenal-still.svg">
+    <source media="(max-width: 979px)" srcset="assets/ronin/arsenal-compact-motion.svg">
+    <img src="assets/ronin/arsenal-motion.svg" alt="Foundations: HTML5, CSS, JavaScript, TypeScript. Game development &amp; interfaces: React, Three.js. Workflow: Vite, Vitest, Git.">
+  </picture>
 </p>
 
 <h2 align="center"><img src="assets/ronin/cup.svg" width="32" alt="" align="middle"> Trophy hall</h2>
