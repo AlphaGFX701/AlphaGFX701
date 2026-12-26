@@ -49,15 +49,15 @@
 
 <table>
 <tr>
-<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/passive/Yasuo_Passive.png" width="64" alt="Way of the Wanderer" title="Way of the Wanderer"><br><kbd>P</kbd></td>
-<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoQ1Wrapper.png" width="64" alt="Steel Tempest" title="Steel Tempest"><br><kbd>Q</kbd></td>
-<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoW.png" width="64" alt="Wind Wall" title="Wind Wall"><br><kbd>W</kbd></td>
-<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoE.png" width="64" alt="Sweeping Blade" title="Sweeping Blade"><br><kbd>E</kbd></td>
-<td width="180" align="center" valign="top"><img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/spell/YasuoR.png" width="64" alt="Last Breath" title="Last Breath"><br><kbd>R</kbd></td>
+<td width="180" align="center" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ionia/skills/p.png"><img src="assets/ionia/skills/p.gif" width="64" alt="Way of the Wanderer" title="Way of the Wanderer"></picture><br><kbd>P</kbd></td>
+<td width="180" align="center" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ionia/skills/q.png"><img src="assets/ionia/skills/q.gif" width="64" alt="Steel Tempest" title="Steel Tempest"></picture><br><kbd>Q</kbd></td>
+<td width="180" align="center" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ionia/skills/w.png"><img src="assets/ionia/skills/w.gif" width="64" alt="Wind Wall" title="Wind Wall"></picture><br><kbd>W</kbd></td>
+<td width="180" align="center" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ionia/skills/e.png"><img src="assets/ionia/skills/e.gif" width="64" alt="Sweeping Blade" title="Sweeping Blade"></picture><br><kbd>E</kbd></td>
+<td width="180" align="center" valign="top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ionia/skills/r.png"><img src="assets/ionia/skills/r.gif" width="64" alt="Last Breath" title="Last Breath"></picture><br><kbd>R</kbd></td>
 </tr>
 </table>
 
-<p align="center"><sub><a href="https://www.leagueoflegends.com/en-us/champions/yasuo/#abilities">Explore Yasuo’s abilities ↗</a> · Ability icons by Riot Games</sub></p>
+<p align="center"><sub><a href="https://www.leagueoflegends.com/en-us/champions/yasuo/#abilities">Explore Yasuo’s abilities ↗</a> · Skill art by Riot Games</sub></p>
 
 <h2 align="center"><img src="assets/ronin/scroll.svg" width="32" alt="" align="middle"> Side quests</h2>
 
