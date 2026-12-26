@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley."><img src="assets/ionia/katana.svg" width="100%" alt="Yasuo · The Unforgiven. A silver katana beneath cherry blossoms.">
+  <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley."><img src="assets/ionia/katana.gif" width="100%" alt="Yasuo · The Unforgiven. Light runs along a silver blade as the wind carries cherry blossoms past it.">
 </p>
 
 <p align="center">
   <sub><strong>🌸 Homeland · Ionia</strong>　 <strong>⚔️ Fighter / Assassin</strong></sub><br>
-  <em>I am Yasuo. I can command the wind. I’m still learning to live with the silence after a duel.</em>
+  <em>I build browser games, learning tools and extensions for players.</em>
 </p>
 
 <p align="center">
-  <a href="#user-content--way-of-the-wanderer">🍃 My story</a> ·
+  <a href="#user-content--way-of-the-wanderer">🍃 Yasuo</a> ·
   <a href="#user-content--featured-quests">⚔️ Projects</a> ·
   <a href="#user-content--side-quests">📜 Quest log</a> ·
   <a href="#user-content--arsenal">🛠️ Arsenal</a> ·
@@ -16,7 +16,7 @@
   <a href="#user-content--github-analytics">📊 Stats</a>
 </p>
 
-<p align="center"><sub>AlphaGFX701 · <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/">League of Legends fan profile</a></sub></p>
+<p align="center"><sub><strong>AlphaGFX701</strong> · <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/">League of Legends fan profile</a></sub></p>
 
 <h2 align="center"><img src="assets/ronin/gate.svg" width="32" alt="" align="middle"> Featured quests</h2>
 
@@ -24,12 +24,12 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/AlphaGFX701/FilmJaek"><img src="assets/filmjaek.svg" width="100%" alt="FilmJaek — Latest project"></a>
-<p>Track free games across five stores.<br>Get a reminder before a giveaway ends.</p>
+<p>Track free games across five stores and catch giveaways before they end.</p>
 <a href="https://github.com/AlphaGFX701/FilmJaek"><strong>Explore FilmJaek →</strong></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><img src="assets/eduquest.svg" width="100%" alt="EduQuest — A role-playing game about C programming"></a>
-<p>Solve C puzzles to cast spells.<br>Time your parries to counter attacks.</p>
+<p>Solve C puzzles to cast spells and time your parries to counter attacks.</p>
 <a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><strong>Watch EduQuest →</strong></a>
 </td>
 </tr>
@@ -41,11 +41,13 @@
 
 <h2 align="center"><img src="assets/ronin/moon.svg" width="32" alt="" align="middle"> Way of the Wanderer</h2>
 
-<img src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yasuo.png" align="left" width="88" alt="Yasuo from League of Legends">
+<p align="center">
+  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_36.jpg" width="24%" alt="Spirit Blossom Yasuo" title="Spirit Blossom" align="middle"></a>
+  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_0.jpg" width="27%" alt="Yasuo, the Unforgiven" title="Yasuo" align="middle"></a>
+  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_68.jpg" width="24%" alt="Foreseen Yasuo" title="Foreseen" align="middle"></a>
+</p>
 
-My master died while I was away from my post. They blamed me. When my half-brother [Yone](https://www.leagueoflegends.com/en-us/champions/yone/) tracked me down, I drew my sword against him. I won that duel. I wish I hadn’t.
-
-The truth about my master finally came out. It cleared my name, but I still carry the weight of that day. So I walk the roads of Ionia, listening for the wind.
+<p align="center"><em>They cleared my name. I still hear my brother’s blade in the wind.</em></p>
 
 <table>
 <tr>
@@ -57,26 +59,7 @@ The truth about my master finally came out. It cleared my name, but I still carr
 </tr>
 </table>
 
-<p align="center"><em>Two clean thrusts. On the third, a whirlwind. I follow it into the sky.</em><br><sub>Portrait and ability icons by Riot Games · <a href="https://developer.riotgames.com/docs/lol#data-dragon">Data Dragon</a></sub></p>
-
-<details>
-<summary><strong>🍃 My techniques · Passive, Q, W, E and R</strong></summary>
-
-- **Passive · Way of the Wanderer** — Moving builds Flow. At full Flow, a hit from a champion or monster triggers my shield.
-- **Q · Steel Tempest** — Two successful thrusts in quick succession let me send a whirlwind through my opponents on the third.
-- **W · Wind Wall** — I raise a gust that stops incoming projectiles.
-- **E · Sweeping Blade** — I dash through an enemy. If I thrust mid-dash, the blade sweeps a circle around me.
-- **R · Last Breath** — I close the distance to an airborne champion and strike while they hang in the air.
-
-</details>
-
-<h3 align="center">🎮 Behind the blade · AlphaGFX701</h3>
-
-I build browser games, learning tools and extensions for players. In a game, a split second can decide a parry. In FilmJaek, the timing that matters is getting a reminder before a giveaway ends.
-
-- 🎮 **What I enjoy** · Mixing pixel art with 3D worlds and finding new uses for familiar controls. Sometimes the whole phone is the controller.
-- 📚 **What I'm learning** · How to combine React interfaces with Three.js scenes so players can read a fight at a glance.
-- 🧩 **What I want to build next** · More ways to learn by playing. I like the idea of a coding mistake becoming the next puzzle.
+<p align="center"><sub><a href="https://www.leagueoflegends.com/en-us/champions/yasuo/#abilities">Explore Yasuo’s abilities ↗</a> · Art and icons by Riot Games</sub></p>
 
 <h2 align="center"><img src="assets/ronin/scroll.svg" width="32" alt="" align="middle"> Side quests</h2>
 
