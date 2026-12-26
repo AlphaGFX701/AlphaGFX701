@@ -97,13 +97,13 @@
 <h2 align="center"><img src="assets/ronin/chart.svg" width="32" alt="" align="middle"> GitHub analytics</h2>
 
 <p align="center">
-  <img src="assets/ronin/stats.svg" width="400" alt="25 public repositories, 207 contributions in the past year, 12 languages and 1 star received">
-  <img src="assets/ronin/languages.svg" width="400" alt="Most used languages by code size, led by TypeScript, CSS, HTML, JavaScript and Python">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ronin/stats.svg"><img src="assets/ronin/stats-motion.svg" width="400" alt="25 public repositories, 207 contributions in the past year, 12 languages and 1 star received"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ronin/languages.svg"><img src="assets/ronin/languages-motion.svg" width="400" alt="Languages by public code size. TypeScript 66%, CSS 11.3%, HTML 10.1%, JavaScript 9%, Python 2.9%, other languages 0.7%."></picture>
 </p>
 
 <h3 align="center">🏮 Contribution trail</h3>
 <p align="center">
-  <img src="assets/ronin/trail.svg" width="100%" alt="Monthly contributions in 2026. July 15, August 60, September 14, October 21, November 15, December 82 through the 26th."><br>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ronin/trail.svg"><img src="assets/ronin/trail-motion.svg" width="100%" alt="Monthly contributions in 2026. July 15, August 60, September 14, October 21, November 15, December 82 through the 26th."></picture><br>
   <sub>December 26, 2026 snapshot · Language shares by bytes in public repositories.<br>
   The chart shows monthly contributions from July through December 26.</sub>
 </p>
