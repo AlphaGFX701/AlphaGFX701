@@ -23,13 +23,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AlphaGFX701/FilmJaek"><img src="assets/filmjaek.svg" width="100%" alt="FilmJaek — Latest project"></a>
-<p>Track free games across five stores and catch giveaways before they end.</p>
+<a href="https://github.com/AlphaGFX701/FilmJaek"><img src="assets/ionia/filmjaek.gif" width="100%" alt="FilmJaek · Tracking a giveaway and previewing its calendar reminder"></a>
+<p>Track free games across five stores.</p>
 <a href="https://github.com/AlphaGFX701/FilmJaek"><strong>Explore FilmJaek →</strong></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><img src="assets/eduquest.svg" width="100%" alt="EduQuest — A role-playing game about C programming"></a>
-<p>Solve C puzzles to cast spells and time your parries to counter attacks.</p>
+<a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><img src="assets/ionia/eduquest.gif" width="100%" alt="EduQuest · Answering a C question and casting Fireball in a test battle"></a>
+<p>Solve C puzzles to cast spells.</p>
 <a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><strong>Watch EduQuest →</strong></a>
 </td>
 </tr>
@@ -42,9 +42,7 @@
 <h2 align="center"><img src="assets/ronin/moon.svg" width="32" alt="" align="middle"> Way of the Wanderer</h2>
 
 <p align="center">
-  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_36.jpg" width="24%" alt="Spirit Blossom Yasuo" title="Spirit Blossom" align="middle"></a>
-  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_0.jpg" width="27%" alt="Yasuo, the Unforgiven" title="Yasuo" align="middle"></a>
-  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_68.jpg" width="24%" alt="Foreseen Yasuo" title="Foreseen" align="middle"></a>
+  <a href="https://www.leagueoflegends.com/en-us/champions/yasuo/"><img src="assets/ionia/dragon.jpg" width="100%" alt="Truth Dragon Yasuo beneath autumn branches"></a>
 </p>
 
 <p align="center"><em>They cleared my name. I still hear my brother’s blade in the wind.</em></p>
@@ -59,7 +57,7 @@
 </tr>
 </table>
 
-<p align="center"><sub><a href="https://www.leagueoflegends.com/en-us/champions/yasuo/#abilities">Explore Yasuo’s abilities ↗</a> · Art and icons by Riot Games</sub></p>
+<p align="center"><sub><a href="https://www.leagueoflegends.com/en-us/champions/yasuo/#abilities">Explore Yasuo’s abilities ↗</a> · Ability icons by Riot Games</sub></p>
 
 <h2 align="center"><img src="assets/ronin/scroll.svg" width="32" alt="" align="middle"> Side quests</h2>
 
