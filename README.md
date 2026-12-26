@@ -89,9 +89,7 @@
 
 <p align="center">
   <strong>✨ Achievement unlocked · YOLO ✨</strong><br>
-  <img src="assets/ronin/laurel-left.svg" width="23%" alt="" align="middle">
-  <a href="https://github.com/AlphaGFX701?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="112" alt="GitHub YOLO achievement" align="middle"></a>
-  <img src="assets/ronin/laurel-right.svg" width="23%" alt="" align="middle"><br>
+  <a href="https://github.com/AlphaGFX701?achievement=yolo&amp;tab=achievements"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ronin/yolo-still.png"><img src="assets/ronin/yolo.webp" width="512" alt="GitHub YOLO achievement with golden laurels and drifting autumn leaves"></picture></a><br>
   Merged a pull request without a review.<br>
   <a href="https://github.com/AlphaGFX701?tab=achievements">View GitHub achievements →</a>
 </p>
