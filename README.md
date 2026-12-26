@@ -10,12 +10,12 @@ I build browser games and tools for players.</p>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/AlphaGFX701/FilmJaek"><img src="assets/filmjaek.svg" width="100%" alt="FilmJaek — Latest project"></a>
-<p>Track free games across five stores and get deadline reminders.</p>
+<p>Track free games across five stores.<br>Get a reminder before a giveaway ends.</p>
 <a href="https://github.com/AlphaGFX701/FilmJaek"><strong>Explore FilmJaek →</strong></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><img src="assets/eduquest.svg" width="100%" alt="EduQuest — A role-playing game about C programming"></a>
-<p>Solve C puzzles to cast spells. Time your parries to counter attacks.</p>
+<p>Solve C puzzles to cast spells.<br>Time your parries to counter attacks.</p>
 <a href="https://github.com/AlphaGFX701/AlphaGFX701/releases/tag/eduquest-world-atlas"><strong>Watch EduQuest →</strong></a>
 </td>
 </tr>
