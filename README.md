@@ -5,11 +5,11 @@
 <h1 align="center">🍃 AlphaGFX701 · The Wandering Blade</h1>
 <p align="center"><em>The wind guides my blade. Curiosity guides my code.</em></p>
 <p align="center">
-  <a href="#-featured-quests">⚔️ Projects</a> ·
-  <a href="#-side-quests">📜 Quest log</a> ·
-  <a href="#-arsenal">🛠️ Arsenal</a> ·
-  <a href="#-trophy-hall">🏆 Trophies</a> ·
-  <a href="#-github-analytics">📊 Stats</a>
+  <a href="#user-content--featured-quests">⚔️ Projects</a> ·
+  <a href="#user-content--side-quests">📜 Quest log</a> ·
+  <a href="#user-content--arsenal">🛠️ Arsenal</a> ·
+  <a href="#user-content--trophy-hall">🏆 Trophies</a> ·
+  <a href="#user-content--github-analytics">📊 Stats</a>
 </p>
 
 <p align="center">I build browser games, learning tools and extensions for players.<br>
@@ -95,6 +95,6 @@ My favorite part is getting the timing right, from a last-second parry to a remi
 
 <p align="center">
   <img src="assets/wind.svg" width="14%" alt="" align="middle">
-  <a href="https://github.com/AlphaGFX701/AlphaGFX701/issues/new">💬 Suggest a game mechanic</a> · <a href="#-featured-quests">Back to quests ↑</a>
+  <a href="https://github.com/AlphaGFX701/AlphaGFX701/issues/new">💬 Suggest a game mechanic</a> · <a href="#user-content--featured-quests">Back to quests ↑</a>
   <img src="assets/wind.svg" width="14%" alt="" align="middle">
 </p>
