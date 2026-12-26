@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley."><img src="assets/ionia/windborne.svg" width="100%" alt="Yasuo · The Unforgiven">
+  <img src="assets/wanderer.gif" width="100%" alt="A wandering samurai watches golden leaves drift across a moonlit valley."><img src="assets/ionia/katana.svg" width="100%" alt="Yasuo · The Unforgiven. A silver katana beneath cherry blossoms.">
 </p>
 
 <p align="center">
